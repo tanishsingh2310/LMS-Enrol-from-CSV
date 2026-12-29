@@ -1,0 +1,55 @@
+.ecsv-launch .btn, .ecsv-launch.btn {background:#12518c!important;color:#fff!important;border-color:#12518c!important}
+.ecsv-page {max-width:1120px;margin:1rem auto 2rem;color:#23364b;line-height:1.55}
+.ecsv-page .ecsv-top,.ecsv-page .ecsv-actions {display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.ecsv-page .ecsv-top {justify-content:space-between;margin-bottom:1rem}
+.ecsv-page h2,.ecsv-page h3 {color:#154774;margin:0;font-weight:650}
+.ecsv-page h2 {font-size:1.6rem}
+.ecsv-page h3 {font-size:1.18rem;margin-bottom:.7rem}
+.ecsv-page .ecsv-card,.ecsv-page .ecsv-alert {padding:1.3rem 1.5rem;border-radius:12px;border:1px solid #d6e1eb;background:#fff;margin-bottom:1rem}
+.ecsv-page .ecsv-card {box-shadow:0 4px 16px #18344b0a}
+.ecsv-page .ecsv-instructions {margin:0;padding-inline-start:1.3rem}
+.ecsv-page .ecsv-instructions li {padding-inline-start:.2rem;margin-bottom:.38rem}
+.ecsv-page .ecsv-instructions li::marker {color:#12518c}
+.ecsv-page .ecsv-instructions code {color:#124c7e;background:#eaf3fa;padding:.08em .28em;overflow-wrap:anywhere}
+.ecsv-page .ecsv-tools {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.ecsv-page .ecsv-tools .ecsv-card {min-width:0}
+.ecsv-page .ecsv-file {display:block;width:100%;padding:1.1rem .8rem;margin:.3rem 0;border:1px dashed #7195b2;border-radius:8px;background:#f4f8fc}
+.ecsv-page .ecsv-file::file-selector-button {border:1px solid #b5d1e7;border-radius:6px;background:#e2eef9;color:#124b7e;font-weight:600;padding:.5rem .7rem;margin-inline-end:.7rem;cursor:pointer}
+.ecsv-page .ecsv-button {display:inline-block;padding:.6rem 1rem;border:1px solid #12518c;border-radius:7px;background:#12518c;color:white;text-decoration:none;font-size:1rem;font-weight:600;line-height:1.4;cursor:pointer}
+.ecsv-page .ecsv-button.ecsv-outline {background:#fff;color:#12518c}
+.ecsv-page .ecsv-button:hover {color:white;background:#093b67;text-decoration:none}
+.ecsv-page :focus-visible {outline:3px solid #cb6a15;outline-offset:3px}
+.ecsv-page .ecsv-actions {margin-top:1.2rem}
+.ecsv-page small {font-size:.875rem;color:#546477}
+.ecsv-page .ecsv-names,.ecsv-page .ecsv-note,.ecsv-page .ecsv-ok {margin-top:1rem;padding:.9rem 1rem;background:#eef5fa;color:#124b7e;border-radius:7px}
+.ecsv-page .ecsv-names summary {cursor:pointer;font-weight:600}
+.ecsv-page .ecsv-name-list {margin:.7rem 0;display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.ecsv-page .ecsv-name-list strong {min-width:5.5rem}
+.ecsv-page .ecsv-scroll {overflow:auto;max-height:28rem;border-radius:8px;border:1px solid #d6e1eb;background:#fff}
+.ecsv-page .ecsv-table {width:100%;border-collapse:collapse;font-size:.94rem;text-align:start;color:#23364b}
+.ecsv-page .ecsv-table th,.ecsv-page .ecsv-table td {text-align:start;padding:.7rem .85rem;vertical-align:top;overflow-wrap:anywhere}
+.ecsv-page .ecsv-table th {background:#12518c;color:#fff;position:sticky;top:0;white-space:nowrap}
+.ecsv-page .ecsv-table tbody tr+tr {border-top:1px solid #d6e1eb}
+.ecsv-page .ecsv-table tbody tr:nth-child(even) {background:#f7fafd}
+.ecsv-page .ecsv-review-table {min-width:42rem}
+.ecsv-page .ecsv-example {margin:.7rem 0 1rem}
+.ecsv-page .ecsv-example td,.ecsv-page .ecsv-example th {padding:.45rem .6rem}
+.ecsv-page .ecsv-tag {display:inline-block;padding:.18rem .52rem;margin:.1rem .15rem .1rem 0;border-radius:5px;background:#e7eff7;color:#214b70;font-weight:600;font-size:.89rem}
+.ecsv-page .ecsv-add,.ecsv-page .ecsv-ok {background:#e4f5ec;color:#17643e}
+.ecsv-page .ecsv-note {background:#fff4df;color:#744108;border-left:4px solid #ca750c}
+.ecsv-page .ecsv-note label {display:block;margin:.4rem 0 0}
+.ecsv-page .ecsv-flag {display:block;color:#894909;font-size:.88rem}
+.ecsv-page .ecsv-alert {background:#fff4f3;color:#78271e;border-color:#ecbbb5;border-left:5px solid #b42318}
+.ecsv-page .ecsv-alert h3 {color:#90251c}
+.ecsv-page .ecsv-alert .ecsv-table th {background:#8a2a21}
+.ecsv-page .ecsv-alert td:first-child {min-width:5rem;max-width:12rem}
+.ecsv-page .ecsv-alert td:last-child {min-width:14rem}
+.ecsv-page .ecsv-totals {display:grid;grid-template-columns:repeat(4, minmax(0,1fr));background:#eff5fb;border-radius:8px}
+.ecsv-page .ecsv-totals div {padding:.75rem 1rem}
+.ecsv-page .ecsv-totals dt {font-size:.87rem;font-weight:500}
+.ecsv-page .ecsv-totals dd {margin:0;color:#12518c;font-size:1.35rem;font-weight:650}
+@media(max-width:780px) {
+    .ecsv-page .ecsv-tools {display:block}
+    .ecsv-page .ecsv-totals {grid-template-columns:repeat(2, minmax(0,1fr))}
+    .ecsv-page .ecsv-card,.ecsv-page .ecsv-alert {padding:1rem}
+}

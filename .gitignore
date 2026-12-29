@@ -1,0 +1,41 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# JavaScript development dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+*~
+
+# Test-generated files
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+
+# Installation packages
+*.zip
+*.tar
+*.tar.gz
+
+# Database dumps and backups
+*.sql
+*.sqlite
+*.sqlite3
